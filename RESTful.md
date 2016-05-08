@@ -1,4 +1,4 @@
-## This table will list all the endpoints and their available CRUD actions:
+#### This table will list all the endpoints and their available CRUD actions:
 
 | **HTTP Method** | **Resource Endpoint** | **Input** | **Success Response** | **Error Response** | **Description** |
 |:------:|:------:|:------:|:------:|:------:|:------:|

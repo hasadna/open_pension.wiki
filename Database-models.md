@@ -14,4 +14,6 @@ To create a Graphical representation of the models:
 
 [Graphical representation of the models]: https://cloud.githubusercontent.com/assets/7319659/16016410/959138ca-31a3-11e6-90f2-b2ee04b4e094.jpg
 
+ ![alt text](https://cloud.githubusercontent.com/assets/7319659/16016410/959138ca-31a3-11e6-90f2-b2ee04b4e094.jpg "Graphical representation of the models")
+
 

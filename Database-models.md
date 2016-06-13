@@ -7,3 +7,8 @@ The primary key of that table is the combination of the next fields:
 * instrument_id
 * currency (?)
 
+To create a Graphical representation of the models:
+
+* Install [Graphviz](www.graphviz.org/)
+* Generate a PDF by typing 'python manage.py graph_models pension | dot -Tpdf > ModelGraph.pdf'
+

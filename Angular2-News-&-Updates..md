@@ -1,2 +1,0 @@
-* New router refactoring (after RC the `router` named `router-deprecated` and there's a new `router` component): [Link](https://docs.google.com/document/d/1WLSNV3V1AKdwLwRiLuN7JqbPBKQ_S5quRlcT5LPIldw/edit?pref=2&pli=1#heading=h.roqf88l1aw2o).
-* 

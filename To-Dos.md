@@ -1,3 +1,0 @@
-- [ ] There isn't any `submit` button to the `contact-us` form ([link](https://projects.invisionapp.com/share/NQ8FHKVZ2#/screens/189870341)).
-- [ ] We need the blog link (in the `header`.
-- [ ] We need the blog style.

@@ -1,19 +1,13 @@
-Data taken from the _pension_data_all_ table.
-The primary key of that table is the combination of the next fields:
-* managing_body
-* report_year
-* report_qurater (the column itself with a typo)
-* fund
-* instrument_id
-* currency (?)
 
 To create a Graphical representation of the models:
 
 * Install [Graphviz](http://www.graphviz.org/)
-* Generate a PDF by typing 'python manage.py graph_models pension | dot -Tpdf > ModelGraph.pdf'
+* Generate a PDF by typing `./manage.py graph_models blog -g -o blog_visualized.png`
 
-[Graphical representation of the models]: https://cloud.githubusercontent.com/assets/7319659/16016410/959138ca-31a3-11e6-90f2-b2ee04b4e094.jpg
+---
 
- ![alt text](https://cloud.githubusercontent.com/assets/7319659/16016410/959138ca-31a3-11e6-90f2-b2ee04b4e094.jpg "Graphical representation of the models")
+![](https://cloud.githubusercontent.com/assets/3472902/22985063/f4c8430a-f3af-11e6-80ad-3cc7d55f19fa.png)
 
+---
 
+![](https://cloud.githubusercontent.com/assets/3472902/22985064/f4e77108-f3af-11e6-9b28-1068b3a25ab8.png)

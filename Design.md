@@ -1,0 +1,1 @@
+Reference to 2.0.0 design: https://projects.invisionapp.com/share/NQ8FHKVZ2#/screens

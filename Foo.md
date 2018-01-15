@@ -21,7 +21,7 @@
 |19.| ענף מסחר | activity_industry | |
 |20.| תאריך שערוך אחרון | date_of_revaluation | |
 |21.| אופי הנכס | type_of_asset | |
-|22.| שעור תשואה במהלך התקופה | | |
+|22.| שעור תשואה במהלך התקופה | rate_of_return_during_period | |
 |23.| סכום ההתחייבות | liabilities | |
 |24.| תאריך סיום ההתחייבות | expiry_date_of_liabilities | |
 |25.| ריבית אפקטיבית | effective_rate | |

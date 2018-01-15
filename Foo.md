@@ -24,11 +24,9 @@
 |22.| שעור תשואה במהלך התקופה | | |
 |23.| סכום ההתחייבות | liabilities | |
 |24.| תאריך סיום ההתחייבות | expiry_date_of_liabilities | |
-|25.| שער ריבית | | |
-|26.| ריבית אפקטיבית | effective_rate | |
-|27.| עלות מתואמת | coordinated_cost | |
-|28.| נכס הבסיס | underlying_asset | |
-|29.| קונסורציום | consortium | |
-|30.| שיעור ריבית ממוצע | average_rate | |
-|31.| תנאי ושיעור ריבית | | |
-|32.| שוי משוערך | par_value | |
+|25.| ריבית אפקטיבית | effective_rate | |
+|26.| עלות מתואמת | coordinated_cost | |
+|27.| נכס הבסיס | underlying_asset | |
+|28.| קונסורציום | consortium | |
+|29.| שיעור ריבית ממוצע | average_rate | |
+|30.| שוי משוערך | par_value | |

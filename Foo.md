@@ -1,6 +1,6 @@
 | Hebrew | English | Old DB |
 |--------|---------|--------|
-|מספר ני"ע | instrument_id | |
+| מספר ני"ע | instrument_id | |
 | מספר מנפיק | Instrument_ID | |
 | דירוג | Rating | |
 | שם מדרג | Rating_Agency | |
@@ -27,3 +27,7 @@
 | שער ריבית | rate | |
 | ריבית אפקטיבית | effective_rate | |
 | עלות מתואמת | coordinated_cost | |
+| נכס הבסיס | underlying_asset | |
+| קונסורציום | consortium | |
+| שיעור ריבית ממוצע | average_rate | |
+| תנאי ושיעור ריבית | rate | |

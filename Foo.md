@@ -13,7 +13,7 @@
 |11.| זירת מסחר | trading_floor | |
 |12.| תאריך רכישה | date_of_purchase | |
 |13.| מח"מ | average_of_duration | |
-|14.| ערך נקוב | | |
+|14.| ערך נקוב | par_value | |
 |15.| שער | rate | |
 |16.| שעור מערך נקוב מונפק | rate_of_ipo | |
 |17.| ספק המידע | informer | |
@@ -29,4 +29,4 @@
 |27.| נכס הבסיס | underlying_asset | |
 |28.| קונסורציום | consortium | |
 |29.| שיעור ריבית ממוצע | average_rate | |
-|30.| שוי משוערך | par_value | |
+|30.| שוי משוערך | estimated_value | |

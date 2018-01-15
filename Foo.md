@@ -1,7 +1,7 @@
 | Num | Hebrew | English | Old DB |
 |-----|--------|---------|--------|
-|1.| מספר ני"ע | issuer_id | |
-|2.| מספר מנפיק | | |
+|1.| מספר ני"ע | instrument_id | |
+|2.| מספר מנפיק | issuer_id | |
 |3.| דירוג | rating | |
 |4.| שם מדרג | rating_agency | |
 |5.| סוג מטבע | currency | |

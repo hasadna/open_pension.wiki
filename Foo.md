@@ -35,3 +35,8 @@
 |33.| שוי משוערך | estimated_value | par_value |
 |34.| | instrument_type | instrument_type |
 |35.| | instrument_sub_type | instrument_sub_type |
+|36.*| | | issuer |
+
+
+---
+* `* מטבלת טיוב`

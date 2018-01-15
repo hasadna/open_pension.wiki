@@ -36,7 +36,7 @@
 |34.| | instrument_type | instrument_type |
 |35.| | instrument_sub_type | instrument_sub_type |
 |36.*| | | issuer |
-
+|37.*| | | reference_index |
 
 ---
 * `* מטבלת טיוב`
